@@ -1,0 +1,78 @@
+# 🏋️‍♂️ Fitness Client Tracker
+
+## Why I Built This
+
+Imagine a local gym in Lagos. It's buzzing with energy, but behind the scenes, trainers juggle notebooks, spreadsheets, and messaging apps to track client progress. Goals slip through the cracks, communication breaks down, and both clients and coaches lose momentum.
+
+**Fitness Client Tracker** was born from that challenge. It's a straightforward web application that lets fitness professionals:
+
+* **Add** new clients with their email and fitness goal
+* **View** all clients in a clean, dark-themed dashboard
+* **Edit** client details on the fly
+* **Delete** clients when they're no longer active
+
+All in real time, without wrestling with manual files or complex software.
+
+---
+
+## Tech Stack
+
+* **Frontend**: React, Bootstrap, Bootstrap Icons
+* **Backend**: Python, Flask, Flask-CORS
+* **Database**: PostgreSQL (Dockerized locally)
+
+This project focuses on building a solid, maintainable application with clear code and a user-friendly interface. Future steps may include containerization and deployment, but for now, this codebase showcases modern best practices in full-stack development.
+
+---
+
+## Getting Started (Local)
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/yourusername/fitness-client-tracker.git
+   cd fitness-client-tracker
+   ```
+
+2. **Start the backend**
+
+   * Ensure Docker is running
+   * Launch PostgreSQL:
+
+     ```bash
+     docker-compose up -d db
+     ```
+   * Install and run Flask:
+
+     ```bash
+     cd backend
+     pip install -r requirements.txt
+     python app.py
+     ```
+
+3. **Start the frontend**
+
+   ```bash
+   cd frontend
+   npm install
+   npm start
+   ```
+
+4. **Open the app**
+
+   * Frontend: [http://localhost:3000](http://localhost:3000)
+   * Backend API health: [http://localhost:5000/api/clients](http://localhost:5000/api/clients)
+
+---
+
+## What I Learned
+
+* Structuring a React application for CRUD operations
+* Designing a REST API with Flask and connecting to PostgreSQL
+* Managing form state and edit flows in React
+* Error handling and user feedback with spinners and alerts
+* Writing clear, commented code that others can easily follow
+
+---
+
+Feel free to explore, fork, and improve! Your feedback is welcome.
